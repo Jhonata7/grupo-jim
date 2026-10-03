@@ -1,16 +1,48 @@
-# React + Vite
+# Grupo JIM — Saúde e Segurança do Trabalho
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Site institucional desenvolvido em React para apresentar os serviços da **Grupo JIM SST**, reforçar presença digital e facilitar o contato comercial.
 
-Currently, two official plugins are available:
+## Sobre o projeto
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+A aplicação foi estruturada com foco em navegação simples, responsividade e apresentação clara dos serviços de Saúde e Segurança do Trabalho. O projeto também possui otimizações de SEO local e integração de contato pelo WhatsApp.
 
-## React Compiler
+## Tecnologias
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React 19
+- Vite 8
+- JavaScript
+- CSS
+- Lucide React
+- Oxlint
 
-## Expanding the Oxlint configuration
+## Principais recursos
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- Interface responsiva
+- Componentização em React
+- Seções institucionais e de serviços
+- CTA e botão flutuante para WhatsApp
+- Estrutura preparada para SEO local
+- Build otimizado com Vite
+
+## Executando localmente
+
+```bash
+git clone https://github.com/Jhonata7/grupo-jim.git
+cd grupo-jim
+npm install
+npm run dev
+```
+
+Para gerar a versão de produção:
+
+```bash
+npm run build
+```
+
+## Projeto publicado
+
+https://jimsst.com.br/
+
+---
+
+Projeto desenvolvido e mantido por **Jhonata Milani** como parte do meu portfólio de desenvolvimento web.
