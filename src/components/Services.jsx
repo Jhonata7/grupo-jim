@@ -9,6 +9,7 @@ import {
   BadgeCheck,
   ClipboardList,
   ArrowRight,
+  HardHat,
 } from "lucide-react";
 
 const services = [
@@ -94,7 +95,7 @@ export default function Services() {
 
         <a className="trainings-banner" href="/treinamentos">
           <span className="trainings-banner-icon">
-            <GraduationCap size={24} />
+            <HardHat size={24} />
           </span>
 
           <span className="trainings-banner-text">
@@ -103,6 +104,7 @@ export default function Services() {
           </span>
 
           <span className="trainings-banner-cta">
+            <HardHat size={18} />
             Ver treinamentos
             <ArrowRight size={18} />
           </span>

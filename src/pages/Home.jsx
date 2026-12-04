@@ -1,5 +1,6 @@
 import Header from "../components/Header";
 import Hero from "../components/Hero";
+import Marquee from "../components/Marquee";
 import Services from "../components/Services";
 import About from "../components/About";
 import VideoSection from "../components/VideoSection";
@@ -14,6 +15,8 @@ export default function Home() {
 
       <main>
         <Hero />
+
+        <Marquee />
 
         <Services />
 
