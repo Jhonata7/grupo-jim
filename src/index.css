@@ -2924,3 +2924,37 @@ img {
       0 0 0 18px rgba(37, 211, 102, 0);
   }
 }
+
+/* CAPACETE DE OBRA NO BOTÃO DO WHATSAPP */
+
+.whatsapp-helmet {
+  position: absolute;
+
+  top: -14px;
+  left: 50%;
+
+  width: 38px;
+
+  transform: translateX(-50%) rotate(-10deg);
+
+  pointer-events: none;
+
+  filter: drop-shadow(0 3px 4px rgba(0, 0, 0, 0.3));
+
+  z-index: 1;
+}
+
+.whatsapp-helmet svg {
+  display: block;
+
+  width: 100%;
+  height: auto;
+}
+
+@media (max-width: 650px) {
+  .whatsapp-helmet {
+    top: -12px;
+
+    width: 33px;
+  }
+}

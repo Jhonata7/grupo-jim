@@ -25,6 +25,14 @@ export default function App() {
         aria-label="Falar com a JIM SST pelo WhatsApp"
         title="Fale com a JIM SST pelo WhatsApp"
       >
+        <span className="whatsapp-helmet" aria-hidden="true">
+          <svg viewBox="0 0 48 30">
+            <rect x="21" y="0.5" width="6" height="9" rx="3" fill="#f59e0b" />
+            <path d="M9 23a15 12 0 0 1 30 0Z" fill="#ffc61a" />
+            <rect x="3" y="22" width="42" height="5.5" rx="2.75" fill="#f59e0b" />
+          </svg>
+        </span>
+
         <svg
           viewBox="0 0 32 32"
           fill="currentColor"
