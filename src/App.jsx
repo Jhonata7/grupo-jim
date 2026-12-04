@@ -1,6 +1,9 @@
 import Home from "./pages/Home";
+import Trainings from "./pages/Trainings";
 
 export default function App() {
+  const isTrainingsPage =
+    window.location.pathname.startsWith("/treinamentos");
   const whatsappNumber = "5515981280465";
 
   const whatsappMessage =
@@ -12,7 +15,7 @@ export default function App() {
 
   return (
     <>
-      <Home />
+      {isTrainingsPage ? <Trainings /> : <Home />}
 
       <a
         className="whatsapp-floating"

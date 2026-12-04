@@ -8,6 +8,7 @@ import {
   Flame,
   BadgeCheck,
   ClipboardList,
+  ArrowRight,
 } from "lucide-react";
 
 const services = [
@@ -16,6 +17,8 @@ const services = [
     title: "Treinamentos SST",
     description:
       "Treinamentos de Saúde e Segurança do Trabalho nas modalidades EAD e presencial para empresas na Zona Oeste de São Paulo.",
+    link: "/treinamentos",
+    linkText: "Ver treinamentos",
   },
   {
     icon: Settings,
@@ -105,6 +108,13 @@ export default function Services() {
                 <h3>{service.title}</h3>
 
                 <p>{service.description}</p>
+
+                {service.link && (
+                  <a href={service.link}>
+                    {service.linkText}
+                    <ArrowRight size={17} />
+                  </a>
+                )}
               </article>
             );
           })}

@@ -3,6 +3,8 @@ import {
   ShieldCheck,
 } from "lucide-react";
 
+import logoBranco from "../assets/grupo-jim-logo-branco.png";
+
 export default function VideoSection() {
   return (
     <section
@@ -54,6 +56,13 @@ export default function VideoSection() {
               referrerPolicy="strict-origin-when-cross-origin"
               allowFullScreen
             />
+
+            <div
+              className="video-logo-overlay"
+              aria-hidden="true"
+            >
+              <img src={logoBranco} alt="" />
+            </div>
           </div>
 
           <div className="video-caption">
