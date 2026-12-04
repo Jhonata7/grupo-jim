@@ -83,7 +83,7 @@ export default function Services() {
           </span>
 
           <h2>
-            Treinamentos e soluções completas em Saúde e Segurança do Trabalho.
+            <span className="heading-highlight">Treinamentos</span> e soluções completas em Saúde e Segurança do Trabalho.
           </h2>
 
           <p>
@@ -91,6 +91,22 @@ export default function Services() {
             proteção dos colaboradores e segurança das operações.
           </p>
         </div>
+
+        <a className="trainings-banner" href="/treinamentos">
+          <span className="trainings-banner-icon">
+            <GraduationCap size={24} />
+          </span>
+
+          <span className="trainings-banner-text">
+            <strong>Treinamentos NR com certificado</strong>
+            <small>Presencial e EAD · Zona Oeste de São Paulo</small>
+          </span>
+
+          <span className="trainings-banner-cta">
+            Ver treinamentos
+            <ArrowRight size={18} />
+          </span>
+        </a>
 
         <div className="services-grid">
           {services.map((service) => {
@@ -110,7 +126,7 @@ export default function Services() {
                 <p>{service.description}</p>
 
                 {service.link && (
-                  <a href={service.link}>
+                  <a href={service.link} className="service-card-cta">
                     {service.linkText}
                     <ArrowRight size={17} />
                   </a>

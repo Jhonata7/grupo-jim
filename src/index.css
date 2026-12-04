@@ -2574,3 +2574,263 @@ img {
     width: 100%;
   }
 }
+
+/* =========================
+   DESTAQUE + BANNERZINHO DE TREINAMENTOS
+========================= */
+
+.heading-highlight {
+  padding: 0 8px;
+
+  border-radius: 8px;
+
+  background:
+    linear-gradient(
+      180deg,
+      transparent 58%,
+      rgba(53, 201, 138, 0.5) 58%
+    );
+
+  color: var(--navy);
+
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+.trainings-banner {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+
+  gap: 18px;
+
+  margin-bottom: 38px;
+
+  padding: 18px 24px;
+
+  overflow: hidden;
+
+  border-radius: 20px;
+
+  background:
+    linear-gradient(
+      120deg,
+      var(--navy) 0%,
+      var(--petroleum) 100%
+    );
+
+  color: #ffffff;
+
+  text-decoration: none;
+
+  box-shadow:
+    0 18px 42px rgba(7, 28, 38, 0.2);
+
+  animation: trainings-banner-in 0.7s ease both;
+
+  transition: transform 0.3s ease;
+}
+
+.trainings-banner:hover {
+  transform: translateY(-3px);
+}
+
+.trainings-banner::after {
+  content: "";
+
+  position: absolute;
+
+  top: 0;
+  left: -80%;
+
+  width: 45%;
+  height: 100%;
+
+  background:
+    linear-gradient(
+      105deg,
+      transparent,
+      rgba(255, 255, 255, 0.16),
+      transparent
+    );
+
+  transform: skewX(-18deg);
+
+  animation: trainings-banner-shine 5s ease-in-out infinite;
+}
+
+@keyframes trainings-banner-in {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes trainings-banner-shine {
+  0% {
+    left: -80%;
+  }
+
+  22% {
+    left: 130%;
+  }
+
+  100% {
+    left: 130%;
+  }
+}
+
+.trainings-banner-icon {
+  flex: 0 0 auto;
+
+  width: 50px;
+  height: 50px;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 15px;
+
+  background:
+    linear-gradient(
+      135deg,
+      var(--green),
+      var(--green-dark)
+    );
+
+  color: #ffffff;
+
+  box-shadow:
+    0 10px 24px rgba(31, 167, 109, 0.35);
+}
+
+.trainings-banner-text {
+  display: flex;
+  flex-direction: column;
+
+  gap: 2px;
+}
+
+.trainings-banner-text strong {
+  font-size: 17.5px;
+  line-height: 1.25;
+}
+
+.trainings-banner-text small {
+  color: #bfe6d4;
+
+  font-size: 13.5px;
+}
+
+.trainings-banner-cta {
+  flex: 0 0 auto;
+
+  margin-left: auto;
+
+  display: inline-flex;
+  align-items: center;
+
+  gap: 8px;
+
+  padding: 12px 20px;
+
+  border-radius: 999px;
+
+  background: var(--green-light);
+
+  color: #052b1d;
+
+  font-weight: 800;
+  font-size: 15px;
+
+  transition: gap 0.25s ease;
+}
+
+.trainings-banner:hover .trainings-banner-cta {
+  gap: 12px;
+}
+
+/* CARDS DE SERVIÇO — visual de botão premium */
+
+.service-card {
+  background:
+    linear-gradient(
+      180deg,
+      #ffffff 0%,
+      #f2f8f6 100%
+    );
+}
+
+.service-icon {
+  transition: transform 0.3s ease;
+}
+
+.service-card:hover .service-icon {
+  transform: translateY(-3px) scale(1.07);
+}
+
+.service-card a.service-card-cta {
+  margin-top: auto;
+
+  padding: 13px 20px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 8px;
+
+  border-radius: 999px;
+
+  background:
+    linear-gradient(
+      135deg,
+      var(--green),
+      var(--green-dark)
+    );
+
+  color: #ffffff;
+
+  font-weight: 700;
+
+  box-shadow:
+    0 12px 26px rgba(31, 167, 109, 0.28);
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    gap 0.25s ease;
+}
+
+.service-card a.service-card-cta:hover {
+  color: #ffffff;
+
+  gap: 12px;
+
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 16px 32px rgba(31, 167, 109, 0.36);
+}
+
+@media (max-width: 650px) {
+  .trainings-banner {
+    flex-wrap: wrap;
+
+    padding: 18px 20px;
+  }
+
+  .trainings-banner-cta {
+    margin-left: 0;
+
+    width: 100%;
+
+    justify-content: center;
+  }
+}
