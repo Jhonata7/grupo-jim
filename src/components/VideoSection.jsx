@@ -3,8 +3,6 @@ import {
   ShieldCheck,
 } from "lucide-react";
 
-import logoBranco from "../assets/grupo-jim-logo-branco.png";
-
 export default function VideoSection() {
   return (
     <section
@@ -49,19 +47,12 @@ export default function VideoSection() {
 
           <div className="video-frame">
             <video
-              src="/video-apresentacao.mp4"
+              src="/video-apresentacao-v2.mp4"
               controls
               playsInline
               preload="metadata"
               aria-label="Apresentação da JIM SST"
             />
-
-            <div
-              className="video-logo-overlay"
-              aria-hidden="true"
-            >
-              <img src={logoBranco} alt="" />
-            </div>
           </div>
 
           <div className="video-caption">
