@@ -27,19 +27,19 @@ export default function Hero() {
           <ShieldCheck size={18} />
 
           <span>
-            JIM SST • Atendimento na Zona Oeste de São Paulo
+            JIM SST • Atendimento em todo o Brasil
           </span>
         </div>
 
         <h1>
           Treinamentos e soluções em SST
-          <span> para empresas na Zona Oeste de SP.</span>
+          <span> para empresas em todo o Brasil.</span>
         </h1>
 
         <p className="hero-description">
           Saúde e Segurança do Trabalho com responsabilidade técnica,
-          prevenção de riscos e atendimento personalizado na Lapa,
-          Jaguaré, Vila Leopoldina, Barra Funda e região.
+          prevenção de riscos e atendimento personalizado para
+          empresas de todos os portes e segmentos.
         </p>
 
         <div className="hero-buttons">

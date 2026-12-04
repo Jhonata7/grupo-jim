@@ -187,7 +187,7 @@ export default function Trainings() {
               Capacitação obrigatória das Normas
               Regulamentadoras, com certificado, nas
               modalidades presencial e EAD, para empresas
-              da Zona Oeste de São Paulo.
+              em todo o Brasil.
             </p>
 
             <div className="trainings-hero-features">
@@ -203,7 +203,7 @@ export default function Trainings() {
 
               <div>
                 <MapPin size={19} />
-                Zona Oeste de São Paulo
+                Em todo o Brasil
               </div>
             </div>
           </div>

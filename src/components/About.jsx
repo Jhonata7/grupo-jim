@@ -13,7 +13,7 @@ export default function About() {
         <div className="about-image-wrapper">
           <img
             src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80"
-            alt="Profissionais em treinamento de segurança do trabalho na Zona Oeste de São Paulo"
+            alt="Profissionais em treinamento de segurança do trabalho"
             className="about-image"
           />
 
@@ -40,8 +40,8 @@ export default function About() {
           </span>
 
           <h2>
-            Segurança ocupacional para empresas na
-            Zona Oeste de São Paulo.
+            Segurança ocupacional para empresas em
+            todo o Brasil.
           </h2>
 
           <p>
@@ -52,9 +52,8 @@ export default function About() {
           </p>
 
           <p>
-            O atendimento contempla empresas na Lapa, Jaguaré,
-            Vila Leopoldina, Barra Funda, Jaguara e demais bairros da
-            Zona Oeste, com análise personalizada das necessidades de
+            O atendimento contempla empresas em todo o Brasil,
+            com análise personalizada das necessidades de
             cada operação.
           </p>
 

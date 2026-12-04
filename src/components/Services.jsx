@@ -17,7 +17,7 @@ const services = [
     icon: GraduationCap,
     title: "Treinamentos SST",
     description:
-      "Treinamentos de Saúde e Segurança do Trabalho nas modalidades EAD e presencial para empresas na Zona Oeste de São Paulo.",
+      "Treinamentos de Saúde e Segurança do Trabalho nas modalidades EAD e presencial para empresas em todo o Brasil.",
     link: "/treinamentos",
     linkText: "Ver treinamentos",
   },
@@ -100,7 +100,7 @@ export default function Services() {
 
           <span className="trainings-banner-text">
             <strong>Treinamentos NR com certificado</strong>
-            <small>Presencial e EAD · Zona Oeste de São Paulo</small>
+            <small>Presencial e EAD · Em todo o Brasil</small>
           </span>
 
           <span className="trainings-banner-cta">
