@@ -47,7 +47,7 @@ export default function VideoSection() {
 
           <div className="video-frame">
             <video
-              src="/video-apresentacao-v2.mp4"
+              src="/video-apresentacao-v3.mp4"
               controls
               playsInline
               preload="metadata"
