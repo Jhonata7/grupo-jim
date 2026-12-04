@@ -48,13 +48,12 @@ export default function VideoSection() {
           </div>
 
           <div className="video-frame">
-            <iframe
-              src="https://www.youtube-nocookie.com/embed/GKd5-o2HclE?end=30&rel=0"
-              title="Apresentação da JIM SST"
-              loading="lazy"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-              referrerPolicy="strict-origin-when-cross-origin"
-              allowFullScreen
+            <video
+              src="/video-apresentacao.mp4"
+              controls
+              playsInline
+              preload="metadata"
+              aria-label="Apresentação da JIM SST"
             />
 
             <div
